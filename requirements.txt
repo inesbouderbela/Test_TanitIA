@@ -1,0 +1,11 @@
+numpy==1.26.4
+pdf2image
+pytesseract
+fastapi
+uvicorn
+pandas
+camelot-py[cv]
+joblib
+python-multipart
+scikit-learn==1.2.2
+matplotlib
